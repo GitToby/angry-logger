@@ -19,8 +19,7 @@ When deciding your project needs more aggression, all you have to do is tell the
 import angry_logger
 angry_logger.start()
 ```
-If you're not a fan of naughty words, you can tell the angry logger to be less of a potty mouth.
-```python
+```pythonifgojh0diofjgho0dfipjh-onidjh-kjd-hiopkdprhk[dpkmb[pbdfgkm
 import angry_logger
 angry_logger.start(potty_mouth=False)
 ```
